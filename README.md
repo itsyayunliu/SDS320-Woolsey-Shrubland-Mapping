@@ -4,9 +4,22 @@ How well can a U-Net identify shrubland in the Woolsey Fire area of Southern Cal
 
 The model predictions are compared with ESA WorldCover 2021. The analysis uses a single image from 10 October 2021, so it cannot show how vegetation changed after the fire.
 
+## Download the data and trained model
+
+The input data and trained U-Net model are available through GitHub Releases.
+
+**[Download Woolsey_inputs.zip (131 MB)](https://github.com/itsyayunliu/SDS320-Woolsey-Shrubland-Mapping/releases/download/v1.0.0/Woolsey_inputs.zip)**
+
+1. Download and extract the repository using Code → Download ZIP.
+2. Download and extract `Woolsey_inputs.zip` using the link above.
+3. Copy the contents of the extracted `inputs` folder into the existing `inputs` folder in the repository.
+4. Check that `inputs/best_model.pth` and `inputs/tiles/` are present before running the notebooks.
+
+Data sources and processing details are available in [inputs/README.md](inputs/README.md).
+
 ## Setup
 
-Download or extract the full project, keeping the folder structure intact. Open a terminal in the project folder containing `environment.yml`. An existing SDS320 environment with GeoAI 0.43.0 may also work. To create a new Conda environment, run the following commands.
+Open a terminal in the project folder containing `environment.yml`. An existing SDS320 environment with GeoAI 0.43.0 may also work. To create a new Conda environment, run the following commands.
 
 ```bash
 conda env create -f environment.yml
